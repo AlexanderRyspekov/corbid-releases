@@ -1,0 +1,1 @@
+Corbid installer for https://www.corbid.cc
